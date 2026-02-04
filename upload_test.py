@@ -17,8 +17,8 @@ if not client.bucket_exists(bucket):
 # Upload a test file
 client.fput_object(
     bucket_name=bucket,
-    object_name="test/hello.txt",
-    file_path="/etc/hostname"
+    object_name="/etc/hello_sent.txt",
+    file_path="test/hello.txt"
 )
 
 print("Upload OK")
